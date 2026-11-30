@@ -46,7 +46,7 @@
     "@swc/helpers": "0.5.24",
     "@types/express": "5.0.6",
     "@types/jest": "30.0.0",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "@typescript-eslint/parser": "^8.33.1",
     "@typescript-eslint/rule-tester": "^8.33.1",
     "@typescript-eslint/utils": "^8.33.1",
