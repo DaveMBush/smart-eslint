@@ -2,9 +2,9 @@
 
 ## Getting started
 
-This project uses [pnpm version 8](https://pnpm.io/) for package management. If you don't have it installed, you can install it with `npm i -g pnpm@8`.
+This project uses [pnpm](https://pnpm.io/) for package management. Use the version pinned in `package.json`, for example by enabling [Corepack](https://github.com/nodejs/corepack) with `corepack enable`.
 
-We also use Node version 16, 18 or 20. You can use [nvm](https://github.com/nvm-sh/nvm) to manage your node versions.
+Use Node.js 22.22.3 or later within Node 22, Node.js 24.15.0 or later within Node 24, or Node.js 26 or later. You can use [nvm](https://github.com/nvm-sh/nvm) to manage your node versions.
 
 This project was created with [Nx](https://nx.dev). You can install it with `pnpm i -g nx`. There is also an NX Console plugin available for VS Code and WebStorm that you might find handy.
 

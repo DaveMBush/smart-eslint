@@ -2,6 +2,7 @@
   "name": "@smart-eslint/source",
   "version": "0.0.0",
   "license": "MIT",
+  "packageManager": "pnpm@11.17.0",
   "scripts": {
     "build": "nx affected:build",
     "lint": "nx affected:lint",
@@ -83,7 +84,7 @@
   },
   "engines": {
     "node": ">=22.0.0",
-    "pnpm": ">=10.0.0",
+    "pnpm": ">=11.0.0 <12.0.0",
     "npm": "Please use pnpm instead of npm to install dependencies",
     "yarn": "Please use pnpm instead of yarn to install dependencies"
   },
