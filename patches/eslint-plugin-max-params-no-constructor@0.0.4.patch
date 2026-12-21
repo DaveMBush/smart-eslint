@@ -1,0 +1,13 @@
+diff --git a/lib/index.js b/lib/index.js
+index 94c043852047d45a2466a524fda5c338f0f07257..abd79b2ebf80208b7f0d8cd8b3d77b6ebada4c4c 100644
+--- a/lib/index.js
++++ b/lib/index.js
+@@ -60,7 +60,7 @@ module.exports = {
+       },
+ 
+       create(context) {
+-        const sourceCode = context.getSourceCode();
++        const sourceCode = context.sourceCode;
+         const option = context.options[0];
+         let numParams = 3;
+ 
