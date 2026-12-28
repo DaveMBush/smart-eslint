@@ -19,7 +19,7 @@
     "@angular-eslint/test-utils": "22.8.0",
     "@angular/core": "~22.3.0",
     "express": "5.3.0",
-    "zone.js": "0.16.3"
+    "zone.js": "0.16.4"
   },
   "devDependencies": {
     "@angular/common": "~22.3.0",
